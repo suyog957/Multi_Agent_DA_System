@@ -1,17 +1,34 @@
-torch
-torchvision 
-torchaudio --index-url https://download.pytorch.org/whl/cu121
-transformers 
-pandas 
-matplotlib 
-seaborn 
-fastapi 
-uvicorn
-tensorflow[and-cuda]
-sqlalchemy
-phidata
-groq
-kaggle
-sqlalchemy
-pandasql
-re
+# Core ML/AI Libraries
+torch>=2.5.0
+torchvision>=0.20.0
+torchaudio>=2.5.0
+transformers>=4.40.0
+phidata>=2.0.0
+groq>=0.18.0
+
+# Data Processing
+pandas>=2.0.0
+sqlalchemy>=2.0.0
+pandasql>=0.7.3
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.14.0
+
+# API Framework
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+kaggle>=1.6.0
+python-multipart>=0.0.9
+
+# Logging and Monitoring
+structlog>=24.1.0
+
+# Optional: TensorFlow (comment out if not needed to reduce size)
+# tensorflow[and-cuda]>=2.12.0

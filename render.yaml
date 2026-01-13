@@ -1,0 +1,32 @@
+services:
+  - type: web
+    name: multiagent-da-system
+    env: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    envVars:
+      - key: APP_NAME
+        value: Multi-Agent Data Analysis System
+      - key: APP_VERSION
+        value: 1.0.0
+      - key: ENVIRONMENT
+        value: production
+      - key: LOG_LEVEL
+        value: INFO
+      - key: API_HOST
+        value: 0.0.0.0
+      - key: API_PORT
+        value: 8000
+      - key: GROQ_API_KEY
+        sync: false  # Set this in Render dashboard
+      - key: DEFAULT_LLM_MODEL
+        value: llama-3.3-70b-versatile
+      - key: LLM_TEMPERATURE
+        value: 0.7
+      - key: LLM_MAX_TOKENS
+        value: 2048
+    healthCheckPath: /health
+    autoDeploy: true
+    regions:
+      - oregon
